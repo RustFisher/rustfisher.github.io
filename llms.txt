@@ -1,0 +1,27 @@
+# RustFisher 的自留地
+
+> AI 时代的个人成长实践，一些开发记录，读书笔记与前沿技术实测。
+
+## 站点概述
+- 站点作者: Rust Fisher
+- 主要领域: 前沿 AI 实践与评测 (LLM / 3D Web / 提示工程)、Android & Kotlin、WebRTC、技术架构与个人成长
+- 官网地址: https://blog.rustfisher.com
+
+## 核心分类与精选内容
+
+### 前沿 AI 评测与实践 (AI & LLMs)
+- [AI 生成雨中便利店的网页 (GPT-6.1 sol, Gemini 3.8 Flash, DeepSeek V4.1-Flash)](https://blog.rustfisher.com/rainy-store-gpt6-1sol-gemini3-8flash/): 评测主流大模型使用 Three.js 生成二次元雨夜微缩模型的代码能力对比。
+- [AI 骑自行车的鹈鹕 HTML 测试 (GPT-6 Astra, Gemini 3.8 Flash, DeepSeek 4.1 Flash)](https://blog.rustfisher.com/pelican-bike-demo202609-gpt6astra-gemini3-8flash-deepseek4-1flash/): 对比 GPT、Gemini 与 DeepSeek 的 2D SVG 动画生成与物理逻辑理解。
+- [2025 AI 对话工具与工作流体验](https://blog.rustfisher.com/2025-ai-chat-tools/): 常用 AI 工具评测与开发效率提升心得。
+
+### 移动端与全栈开发 (Android, Kotlin, Web)
+- [Android 开发与架构实践](https://blog.rustfisher.com/categories/Android/): 系统性的 Android 核心技术总结与避坑笔记。
+- [Kotlin 核心与协程技术](https://blog.rustfisher.com/categories/Kotlin/): Kotlin 进阶与移动开发笔记。
+- [WebRTC 与流媒体实践](https://blog.rustfisher.com/categories/WebRTC/): 实时音视频与网络通信开发经验。
+
+### 个人成长与读书笔记
+- [读书笔记与思维框架](https://blog.rustfisher.com/categories/reading/): 商业、效率、精力管理与长期价值书籍笔记。
+
+## 机器可读与抓取资源
+- 全站 Sitemap: https://blog.rustfisher.com/sitemap.xml
+- 英文站点: https://en.rustfisher.com/
