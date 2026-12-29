@@ -19,16 +19,16 @@
   <meta name="author" content="Rust Fisher">
   <meta name="keywords" content="">
   
-    <meta name="description" content="这里汇总了 「Web 3D 交互」 的纯前端实验作品，以及一些移动端应用。无需安装任何客户端，点击卡片即可在浏览器中直接体验。         .aidemos-showcase { margin: 1.2rem 0 2rem; }     .aidemo-stats {       display: grid;       grid-template-columns: repeat(3, min">
+    <meta name="description" content="这里汇总了 「Web 3D 交互」 的纯前端实验作品，以及一些移动端应用。无需安装任何客户端，点击卡片即可在浏览器中直接体验。         .works-showcase { margin: 1.2rem 0 2rem; }     .work-stats {       display: grid;       grid-template-columns: repeat(3, minmax(">
 <meta property="og:type" content="website">
 <meta property="og:title" content="作品橱窗">
 <meta property="og:url" content="https://blog.rustfisher.com/showcase/index.html">
 <meta property="og:site_name" content="RustFisher的自留地">
-<meta property="og:description" content="这里汇总了 「Web 3D 交互」 的纯前端实验作品，以及一些移动端应用。无需安装任何客户端，点击卡片即可在浏览器中直接体验。         .aidemos-showcase { margin: 1.2rem 0 2rem; }     .aidemo-stats {       display: grid;       grid-template-columns: repeat(3, min">
+<meta property="og:description" content="这里汇总了 「Web 3D 交互」 的纯前端实验作品，以及一些移动端应用。无需安装任何客户端，点击卡片即可在浏览器中直接体验。         .works-showcase { margin: 1.2rem 0 2rem; }     .work-stats {       display: grid;       grid-template-columns: repeat(3, minmax(">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://blog.rustfisher.com/ai/rainy-store-gpt6-1sol-gemini3-8flash/rainy-store-gpt-6-1.png">
-<meta property="article:published_time" content="2026-12-29T01:58:48.378Z">
-<meta property="article:modified_time" content="2026-12-29T01:58:48.378Z">
+<meta property="article:published_time" content="2026-12-29T02:13:07.070Z">
+<meta property="article:modified_time" content="2026-12-29T02:13:07.070Z">
 <meta property="article:author" content="Rust Fisher">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://blog.rustfisher.com/ai/rainy-store-gpt6-1sol-gemini3-8flash/rainy-store-gpt-6-1.png">
@@ -329,42 +329,42 @@
 
 <article class="page-content">
   <p>这里汇总了 <strong>「Web 3D 交互」</strong> 的纯前端实验作品，以及一些移动端应用。无需安装任何客户端，点击卡片即可在浏览器中直接体验。</p>
-<div class="aidemos-showcase" id="aidemosShowcase">
+<div class="works-showcase" id="worksShowcase">
   <style>
-    .aidemos-showcase { margin: 1.2rem 0 2rem; }
-    .aidemo-stats {
+    .works-showcase { margin: 1.2rem 0 2rem; }
+    .work-stats {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 12px;
       margin-bottom: 1.25rem;
     }
-    .aidemo-stat {
+    .work-stat {
       background: var(--board-bg-color, #f8f9fa);
       border: 1px solid var(--line-color, rgba(128,128,128,0.2));
       border-radius: 12px;
       padding: 14px 12px;
       text-align: center;
     }
-    .aidemo-stat-num {
+    .work-stat-num {
       display: block;
       font-size: 1.6rem;
       font-weight: 700;
       line-height: 1.2;
       color: var(--text-color, #2c3e50);
     }
-    .aidemo-stat-label {
+    .work-stat-label {
       display: block;
       margin-top: 4px;
       font-size: 0.85rem;
       color: var(--sec-text-color, #6c757d);
     }
-    .aidemo-filters {
+    .work-filters {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
       margin-bottom: 1.4rem;
     }
-    .aidemo-filter-btn {
+    .work-filter-btn {
       border: 1px solid var(--line-color, rgba(128,128,128,0.28));
       background: var(--board-bg-color, transparent);
       color: var(--text-color, #2c3e50);
@@ -375,21 +375,21 @@
       cursor: pointer;
       transition: all 0.18s ease;
     }
-    .aidemo-filter-btn:hover {
+    .work-filter-btn:hover {
       border-color: #2f80ed;
       color: #2f80ed;
     }
-    .aidemo-filter-btn.is-active {
+    .work-filter-btn.is-active {
       background: #2f80ed;
       border-color: #2f80ed;
       color: #fff;
     }
-    .aidemo-grid {
+    .work-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
       gap: 18px;
     }
-    .aidemo-card {
+    .work-card {
       display: flex;
       flex-direction: column;
       background: var(--board-bg-color, #ffffff);
@@ -398,13 +398,13 @@
       overflow: hidden;
       transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
     }
-    .aidemo-card:hover {
+    .work-card:hover {
       transform: translateY(-4px);
       box-shadow: 0 10px 26px rgba(0, 0, 0, 0.12);
       border-color: rgba(47, 128, 237, 0.45);
     }
-    .aidemo-card.is-hidden { display: none; }
-    .aidemo-thumb {
+    .work-card.is-hidden { display: none; }
+    .work-thumb {
       position: relative;
       aspect-ratio: 16 / 9;
       display: flex;
@@ -412,7 +412,7 @@
       justify-content: center;
       overflow: hidden;
     }
-    .aidemo-thumb img {
+    .work-thumb img {
       width: 100%;
       height: 100%;
       object-fit: cover;
@@ -421,13 +421,13 @@
       border-radius: 0 !important;
       box-shadow: none !important;
     }
-    .aidemo-emoji {
+    .work-emoji {
       font-size: 3rem;
       line-height: 1;
       filter: drop-shadow(0 4px 10px rgba(0,0,0,0.22));
       user-select: none;
     }
-    .aidemo-featured-tag {
+    .work-featured-tag {
       position: absolute;
       top: 10px;
       right: 10px;
@@ -439,14 +439,14 @@
       border-radius: 999px;
       backdrop-filter: blur(4px);
     }
-    .aidemo-body {
+    .work-body {
       display: flex;
       flex-direction: column;
       flex: 1;
       padding: 14px 16px 16px;
     }
-    .aidemo-meta { margin-bottom: 8px; }
-    .aidemo-badge {
+    .work-meta { margin-bottom: 8px; }
+    .work-badge {
       display: inline-block;
       font-size: 0.75rem;
       padding: 2px 9px;
@@ -455,21 +455,21 @@
       color: #2f80ed;
       font-weight: 500;
     }
-    .aidemo-title {
+    .work-title {
       margin: 0 0 8px !important;
       font-size: 1.06rem !important;
       line-height: 1.4 !important;
       color: var(--text-color, #2c3e50);
     }
-    .aidemo-desc {
+    .work-desc {
       margin: 0 0 14px !important;
       font-size: 0.88rem;
       line-height: 1.6;
       color: var(--sec-text-color, #5c6b77);
       flex: 1;
     }
-    .aidemo-actions { margin-top: auto; }
-    .aidemo-btn {
+    .work-actions { margin-top: auto; }
+    .work-btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -484,163 +484,164 @@
       border-bottom: none !important;
       transition: background 0.18s ease;
     }
-    .aidemo-btn:hover { background: #1c6dd0; color: #fff !important; }
+    .work-btn:hover { background: #1c6dd0; color: #fff !important; }
     @media (max-width: 576px) {
-      .aidemo-stats { gap: 8px; }
-      .aidemo-stat { padding: 10px 8px; }
-      .aidemo-stat-num { font-size: 1.3rem; }
+      .work-stats { gap: 8px; }
+      .work-stat { padding: 10px 8px; }
+      .work-stat-num { font-size: 1.3rem; }
     }
   </style>
 
-  <div class="aidemo-stats">
-    <div class="aidemo-stat">
-      <span class="aidemo-stat-num">10</span>
-      <span class="aidemo-stat-label">已上线 Web Demo</span>
+  <div class="work-stats">
+    <div class="work-stat">
+      <span class="work-stat-num">10</span>
+      <span class="work-stat-label">已上线作品</span>
     </div>
-    <div class="aidemo-stat">
-      <span class="aidemo-stat-num">5</span>
-      <span class="aidemo-stat-label">3D 场景与探索</span>
+    <div class="work-stat">
+      <span class="work-stat-num">5</span>
+      <span class="work-stat-label">3D 场景与探索</span>
     </div>
-    <div class="aidemo-stat">
-      <span class="aidemo-stat-num">5</span>
-      <span class="aidemo-stat-label">休闲与玩法向</span>
+    <div class="work-stat">
+      <span class="work-stat-num">5</span>
+      <span class="work-stat-label">休闲与玩法向</span>
     </div>
   </div>
 
-  <div class="aidemo-filters" role="tablist" aria-label="Demo 分类筛选">
-    <button type="button" class="aidemo-filter-btn is-active" data-filter="all">全部 (10)</button>
-    <button type="button" class="aidemo-filter-btn" data-filter="scene">3D 场景互动 (5)</button>
-    <button type="button" class="aidemo-filter-btn" data-filter="game">休闲小游戏 (5)</button>
+  <div class="work-filters" role="tablist" aria-label="作品分类筛选">
+    <button type="button" class="work-filter-btn is-active" data-filter="all">全部 (10)</button>
+    <button type="button" class="work-filter-btn" data-filter="scene">3D 场景互动 (5)</button>
+    <button type="button" class="work-filter-btn" data-filter="game">休闲小游戏 (5)</button>
+    
   </div>
 
-  <div class="aidemo-grid">
-    <article class="aidemo-card" data-category="game">
-  <div class="aidemo-thumb" style="background:linear-gradient(135deg, #ff9966 0%, #ff5e62 100%)"><span class="aidemo-emoji" aria-hidden="true">🦃</span></div>
-  <div class="aidemo-body">
-    <div class="aidemo-meta">
-      <span class="aidemo-badge">休闲跑酷</span>
+  <div class="work-grid">
+    <article class="work-card" data-category="scene">
+  <div class="work-thumb" style="background:linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)"><span class="work-emoji" aria-hidden="true">🔮</span><span class="work-featured-tag">精选</span></div>
+  <div class="work-body">
+    <div class="work-meta">
+      <span class="work-badge">3D 球内探索</span>
     </div>
-    <h3 class="aidemo-title">火鸡快跑（Turkey Run 2026）</h3>
-    <p class="aidemo-desc">Three.js 正交俯视角休闲跑酷 Demo，整体玩法节奏明快，适合碎片时间随手玩一会。</p>
-    <div class="aidemo-actions">
-      <a class="aidemo-btn" href="https://en.rustfisher.com/aiwebdemos/turkeyrun2026/index.html" target="_blank" rel="noopener noreferrer">立即试玩 →</a>
-    </div>
-  </div>
-</article>
-<article class="aidemo-card" data-category="scene">
-  <div class="aidemo-thumb" style="background:linear-gradient(135deg, #2b5876 0%, #4e4376 100%)"><img src="/ai/rainy-store-gpt6-1sol-gemini3-8flash/rainy-store-gpt-6-1.png" srcset="/img/loading.gif" lazyload alt="雨夜便利店（Rainy Night Store）" loading="lazy"></div>
-  <div class="aidemo-body">
-    <div class="aidemo-meta">
-      <span class="aidemo-badge">3D 氛围微缩场景</span>
-    </div>
-    <h3 class="aidemo-title">雨夜便利店（Rainy Night Store）</h3>
-    <p class="aidemo-desc">氛围感 3D 微缩便利店，包含雨夜灯光、自动感应门、打伞行人、小猫叫声与打闹、乌鸦及视角切换控制。</p>
-    <div class="aidemo-actions">
-      <a class="aidemo-btn" href="https://en.rustfisher.com/aiwebdemos/store202611/20261123/index.html" target="_blank" rel="noopener noreferrer">进入场景 →</a>
+    <h3 class="work-title">球内世界 · 内穹（Hollow World）</h3>
+    <p class="work-desc">构建在直径 120 米空心球体内壁上的 3D 世界。重力指向球心、四面皆为上坡；漫步聚落、收集星辰碎片，按 V 切换外部剖面浑天仪视角。</p>
+    <div class="work-actions">
+      <a class="work-btn" href="https://en.rustfisher.com/aiwebdemos/web3d-inside-ball/" target="_blank" rel="noopener noreferrer">步入球内 →</a>
     </div>
   </div>
 </article>
-<article class="aidemo-card" data-category="game">
-  <div class="aidemo-thumb" style="background:linear-gradient(135deg, #36d1dc 0%, #5b86e5 100%)"><span class="aidemo-emoji" aria-hidden="true">🪂</span></div>
-  <div class="aidemo-body">
-    <div class="aidemo-meta">
-      <span class="aidemo-badge">3D 高空降落</span>
+<article class="work-card" data-category="game">
+  <div class="work-thumb" style="background:linear-gradient(135deg, #36d1dc 0%, #5b86e5 100%)"><span class="work-emoji" aria-hidden="true">🪂</span></div>
+  <div class="work-body">
+    <div class="work-meta">
+      <span class="work-badge">3D 高空降落</span>
     </div>
-    <h3 class="aidemo-title">跳伞到大桥上</h3>
-    <p class="aidemo-desc">以高空跳伞与大桥降落为主题的 Three.js 3D 交互 Demo，体验从高空俯冲接近大桥的视觉与空间感。</p>
-    <div class="aidemo-actions">
-      <a class="aidemo-btn" href="https://en.rustfisher.com/aiwebdemos/skydriving2026" target="_blank" rel="noopener noreferrer">开始跳伞 →</a>
-    </div>
-  </div>
-</article>
-<article class="aidemo-card" data-category="scene">
-  <div class="aidemo-thumb" style="background:linear-gradient(135deg, #f7971e 0%, #ffd200 100%)"><span class="aidemo-emoji" aria-hidden="true">👑</span></div>
-  <div class="aidemo-body">
-    <div class="aidemo-meta">
-      <span class="aidemo-badge">趣味 3D 整活</span>
-    </div>
-    <h3 class="aidemo-title">秦始皇骑摇摇车</h3>
-    <p class="aidemo-desc">脑洞向的 3D 趣味小场景，用 Three.js 呈现“秦始皇骑摇摇车”的反差感与动态效果。</p>
-    <div class="aidemo-actions">
-      <a class="aidemo-btn" href="https://en.rustfisher.com/aiwebdemos/qinshihuangyaoyaoche202612" target="_blank" rel="noopener noreferrer">前去围观 →</a>
+    <h3 class="work-title">跳伞到大桥上</h3>
+    <p class="work-desc">以高空跳伞与大桥降落为主题的 Three.js 3D 交互作品，体验从高空俯冲接近大桥的视觉与空间感。</p>
+    <div class="work-actions">
+      <a class="work-btn" href="https://en.rustfisher.com/aiwebdemos/skydriving2026" target="_blank" rel="noopener noreferrer">开始跳伞 →</a>
     </div>
   </div>
 </article>
-<article class="aidemo-card" data-category="scene">
-  <div class="aidemo-thumb" style="background:linear-gradient(135deg, #56ab2f 0%, #a8e063 100%)"><span class="aidemo-emoji" aria-hidden="true">🕊️</span></div>
-  <div class="aidemo-body">
-    <div class="aidemo-meta">
-      <span class="aidemo-badge">3D 休闲互动</span>
+<article class="work-card" data-category="scene">
+  <div class="work-thumb" style="background:linear-gradient(135deg, #56ab2f 0%, #a8e063 100%)"><span class="work-emoji" aria-hidden="true">🕊️</span></div>
+  <div class="work-body">
+    <div class="work-meta">
+      <span class="work-badge">3D 休闲互动</span>
     </div>
-    <h3 class="aidemo-title">广场喂鸽子</h3>
-    <p class="aidemo-desc">轻松治愈的 3D 广场喂鸽子交互场景，可以在浏览器中体验广场氛围与喂鸽子互动。</p>
-    <div class="aidemo-actions">
-      <a class="aidemo-btn" href="https://en.rustfisher.com/aiwebdemos/web3d-pigeon-plaza" target="_blank" rel="noopener noreferrer">去喂鸽子 →</a>
-    </div>
-  </div>
-</article>
-<article class="aidemo-card" data-category="game">
-  <div class="aidemo-thumb" style="background:linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)"><span class="aidemo-emoji" aria-hidden="true">⛷️</span></div>
-  <div class="aidemo-body">
-    <div class="aidemo-meta">
-      <span class="aidemo-badge">3D 运动休闲</span>
-    </div>
-    <h3 class="aidemo-title">3D 滑雪小游戏</h3>
-    <p class="aidemo-desc">基于 Three.js 打造的 3D 滑雪场景小游戏，在浏览器中直接体验雪地滑行与操作乐趣。</p>
-    <div class="aidemo-actions">
-      <a class="aidemo-btn" href="https://en.rustfisher.com/aiwebdemos/web3d-skiing-game/" target="_blank" rel="noopener noreferrer">去滑雪 →</a>
+    <h3 class="work-title">广场喂鸽子</h3>
+    <p class="work-desc">轻松治愈的 3D 广场喂鸽子交互场景，可以在浏览器中体验广场氛围与喂鸽子互动。</p>
+    <div class="work-actions">
+      <a class="work-btn" href="https://en.rustfisher.com/aiwebdemos/web3d-pigeon-plaza" target="_blank" rel="noopener noreferrer">去喂鸽子 →</a>
     </div>
   </div>
 </article>
-<article class="aidemo-card" data-category="scene">
-  <div class="aidemo-thumb" style="background:linear-gradient(135deg, #11998e 0%, #38ef7d 100%)"><span class="aidemo-emoji" aria-hidden="true">🐟</span></div>
-  <div class="aidemo-body">
-    <div class="aidemo-meta">
-      <span class="aidemo-badge">3D 休闲互动</span>
+<article class="work-card" data-category="game">
+  <div class="work-thumb" style="background:linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)"><span class="work-emoji" aria-hidden="true">⛷️</span></div>
+  <div class="work-body">
+    <div class="work-meta">
+      <span class="work-badge">3D 运动休闲</span>
     </div>
-    <h3 class="aidemo-title">锦鲤池 · 喂鱼</h3>
-    <p class="aidemo-desc">轻松治愈的 3D 锦鲤池交互场景。轻点水面投喂鱼食，观看锦鲤游过来抢食，支持中英文切换。</p>
-    <div class="aidemo-actions">
-      <a class="aidemo-btn" href="https://en.rustfisher.com/aiwebdemos/web3d-fish-pool-feed/" target="_blank" rel="noopener noreferrer">去喂鱼 →</a>
-    </div>
-  </div>
-</article>
-<article class="aidemo-card" data-category="game">
-  <div class="aidemo-thumb" style="background:linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%)"><span class="aidemo-emoji" aria-hidden="true">🐦</span></div>
-  <div class="aidemo-body">
-    <div class="aidemo-meta">
-      <span class="aidemo-badge">休闲互动小游戏</span>
-    </div>
-    <h3 class="aidemo-title">树枝小鸟（Birds on Branches）</h3>
-    <p class="aidemo-desc">轻松好玩的网页休闲小游戏。不断会有小鸟停落到树枝上，点击或划动赶走小鸟，别让树枝被压断。</p>
-    <div class="aidemo-actions">
-      <a class="aidemo-btn" href="https://en.rustfisher.com/aiwebdemos/web-birds-on-branches" target="_blank" rel="noopener noreferrer">去赶小鸟 →</a>
+    <h3 class="work-title">3D 滑雪小游戏</h3>
+    <p class="work-desc">基于 Three.js 打造的 3D 滑雪场景小游戏，在浏览器中直接体验雪地滑行与操作乐趣。</p>
+    <div class="work-actions">
+      <a class="work-btn" href="https://en.rustfisher.com/aiwebdemos/web3d-skiing-game/" target="_blank" rel="noopener noreferrer">去滑雪 →</a>
     </div>
   </div>
 </article>
-<article class="aidemo-card" data-category="game">
-  <div class="aidemo-thumb" style="background:linear-gradient(135deg, #134e5e 0%, #71b280 100%)"><span class="aidemo-emoji" aria-hidden="true">📸</span><span class="aidemo-featured-tag">精选</span></div>
-  <div class="aidemo-body">
-    <div class="aidemo-meta">
-      <span class="aidemo-badge">2.5D 生态观鸟摄影</span>
+<article class="work-card" data-category="scene">
+  <div class="work-thumb" style="background:linear-gradient(135deg, #11998e 0%, #38ef7d 100%)"><span class="work-emoji" aria-hidden="true">🐟</span></div>
+  <div class="work-body">
+    <div class="work-meta">
+      <span class="work-badge">3D 休闲互动</span>
     </div>
-    <h3 class="aidemo-title">羽镜 · 生态观鸟（FeatherLens）</h3>
-    <p class="aidemo-desc">2.5D 卡片叠放生态观鸟与长焦摄影体验：望远镜解锁 9 种鸟类（含大雁 V 字编队与猛禽）、静音无人机、AF/MF 对焦与 100 分制拍片评分。</p>
-    <div class="aidemo-actions">
-      <a class="aidemo-btn" href="https://en.rustfisher.com/aiwebdemos/web3d-watching-birds/" target="_blank" rel="noopener noreferrer">去观鸟拍片 →</a>
+    <h3 class="work-title">锦鲤池 · 喂鱼</h3>
+    <p class="work-desc">轻松治愈的 3D 锦鲤池交互场景。轻点水面投喂鱼食，观看锦鲤游过来抢食，支持中英文切换。</p>
+    <div class="work-actions">
+      <a class="work-btn" href="https://en.rustfisher.com/aiwebdemos/web3d-fish-pool-feed/" target="_blank" rel="noopener noreferrer">去喂鱼 →</a>
     </div>
   </div>
 </article>
-<article class="aidemo-card" data-category="scene">
-  <div class="aidemo-thumb" style="background:linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)"><span class="aidemo-emoji" aria-hidden="true">🔮</span><span class="aidemo-featured-tag">精选</span></div>
-  <div class="aidemo-body">
-    <div class="aidemo-meta">
-      <span class="aidemo-badge">3D 球内探索</span>
+<article class="work-card" data-category="game">
+  <div class="work-thumb" style="background:linear-gradient(135deg, #134e5e 0%, #71b280 100%)"><span class="work-emoji" aria-hidden="true">📸</span><span class="work-featured-tag">精选</span></div>
+  <div class="work-body">
+    <div class="work-meta">
+      <span class="work-badge">2.5D 生态观鸟摄影</span>
     </div>
-    <h3 class="aidemo-title">球内世界 · 内穹（Hollow World）</h3>
-    <p class="aidemo-desc">构建在直径 120 米空心球体内壁上的 3D 世界。重力指向球心、四面皆为上坡；漫步聚落、收集星辰碎片，按 V 切换外部剖面浑天仪视角。</p>
-    <div class="aidemo-actions">
-      <a class="aidemo-btn" href="https://en.rustfisher.com/aiwebdemos/web3d-inside-ball/" target="_blank" rel="noopener noreferrer">步入球内 →</a>
+    <h3 class="work-title">羽镜 · 生态观鸟（FeatherLens）</h3>
+    <p class="work-desc">2.5D 卡片叠放生态观鸟与长焦摄影体验：望远镜解锁 9 种鸟类（含大雁 V 字编队与猛禽）、静音无人机、AF/MF 对焦与 100 分制拍片评分。</p>
+    <div class="work-actions">
+      <a class="work-btn" href="https://en.rustfisher.com/aiwebdemos/web3d-watching-birds/" target="_blank" rel="noopener noreferrer">去观鸟拍片 →</a>
+    </div>
+  </div>
+</article>
+<article class="work-card" data-category="game">
+  <div class="work-thumb" style="background:linear-gradient(135deg, #ff9966 0%, #ff5e62 100%)"><span class="work-emoji" aria-hidden="true">🦃</span></div>
+  <div class="work-body">
+    <div class="work-meta">
+      <span class="work-badge">休闲跑酷</span>
+    </div>
+    <h3 class="work-title">火鸡快跑（Turkey Run 2026）</h3>
+    <p class="work-desc">Three.js 正交俯视角休闲跑酷作品，整体玩法节奏明快，适合碎片时间随手玩一会。</p>
+    <div class="work-actions">
+      <a class="work-btn" href="https://en.rustfisher.com/aiwebdemos/turkeyrun2026/index.html" target="_blank" rel="noopener noreferrer">立即试玩 →</a>
+    </div>
+  </div>
+</article>
+<article class="work-card" data-category="scene">
+  <div class="work-thumb" style="background:linear-gradient(135deg, #2b5876 0%, #4e4376 100%)"><img src="/ai/rainy-store-gpt6-1sol-gemini3-8flash/rainy-store-gpt-6-1.png" srcset="/img/loading.gif" lazyload alt="雨夜便利店（Rainy Night Store）" loading="lazy"></div>
+  <div class="work-body">
+    <div class="work-meta">
+      <span class="work-badge">3D 氛围微缩场景</span>
+    </div>
+    <h3 class="work-title">雨夜便利店（Rainy Night Store）</h3>
+    <p class="work-desc">氛围感 3D 微缩便利店，包含雨夜灯光、自动感应门、打伞行人、小猫叫声与打闹、乌鸦及视角切换控制。</p>
+    <div class="work-actions">
+      <a class="work-btn" href="https://en.rustfisher.com/aiwebdemos/store202611/20261123/index.html" target="_blank" rel="noopener noreferrer">进入场景 →</a>
+    </div>
+  </div>
+</article>
+<article class="work-card" data-category="scene">
+  <div class="work-thumb" style="background:linear-gradient(135deg, #f7971e 0%, #ffd200 100%)"><span class="work-emoji" aria-hidden="true">👑</span></div>
+  <div class="work-body">
+    <div class="work-meta">
+      <span class="work-badge">趣味 3D 整活</span>
+    </div>
+    <h3 class="work-title">秦始皇骑摇摇车</h3>
+    <p class="work-desc">脑洞向的 3D 趣味小场景，用 Three.js 呈现“秦始皇骑摇摇车”的反差感与动态效果。</p>
+    <div class="work-actions">
+      <a class="work-btn" href="https://en.rustfisher.com/aiwebdemos/qinshihuangyaoyaoche202612" target="_blank" rel="noopener noreferrer">前去围观 →</a>
+    </div>
+  </div>
+</article>
+<article class="work-card" data-category="game">
+  <div class="work-thumb" style="background:linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%)"><span class="work-emoji" aria-hidden="true">🐦</span></div>
+  <div class="work-body">
+    <div class="work-meta">
+      <span class="work-badge">休闲互动小游戏</span>
+    </div>
+    <h3 class="work-title">树枝小鸟（Birds on Branches）</h3>
+    <p class="work-desc">轻松好玩的网页休闲小游戏。不断会有小鸟停落到树枝上，点击或划动赶走小鸟，别让树枝被压断。</p>
+    <div class="work-actions">
+      <a class="work-btn" href="https://en.rustfisher.com/aiwebdemos/web-birds-on-branches" target="_blank" rel="noopener noreferrer">去赶小鸟 →</a>
     </div>
   </div>
 </article>
@@ -648,10 +649,10 @@
 
   <script>
     (function () {
-      var root = document.getElementById('aidemosShowcase');
+      var root = document.getElementById('worksShowcase');
       if (!root) return;
-      var buttons = root.querySelectorAll('.aidemo-filter-btn');
-      var cards = root.querySelectorAll('.aidemo-card');
+      var buttons = root.querySelectorAll('.work-filter-btn');
+      var cards = root.querySelectorAll('.work-card');
       buttons.forEach(function (btn) {
         btn.addEventListener('click', function () {
           var filter = btn.getAttribute('data-filter');
